@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-11-05T10:08:25.336187",
+  "stats_total": {
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "pnl_usdt": 0.0,
+    "pf": 0.0,
+    "winrate": 0.0
+  },
+  "stats_by_direction": {
+    "LONG": {
+      "trades": 0,
+      "pnl_usdt": 0.0,
+      "pf": 0.0
+    },
+    "SHORT": {
+      "trades": 0,
+      "pnl_usdt": 0.0,
+      "pf": 0.0
+    }
+  },
+  "stats_by_symbol": {},
+  "trades": [],
+  "logs": [],
+  "positions": []
+}
